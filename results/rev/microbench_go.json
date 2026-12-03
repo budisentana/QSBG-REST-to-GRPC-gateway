@@ -1,0 +1,119 @@
+{
+  "host": {
+    "arch": "amd64",
+    "go": "go1.24.7",
+    "gomaxprocs": 1,
+    "num_cpu": 1
+  },
+  "msg_len": 200,
+  "results": [
+    {
+      "scheme": "ecdsa-p256",
+      "signature_bytes": 70,
+      "public_key_bytes": 65,
+      "keygen": {
+        "n": 200,
+        "median_us": 12.235,
+        "p95_us": 41.395,
+        "mean_us": 18.28315
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 30.588,
+        "p95_us": 44.404,
+        "mean_us": 33.116693
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 61.7,
+        "p95_us": 86.937,
+        "mean_us": 67.7230245
+      },
+      "sign_ops_per_s_one_core": 30196.251781541112,
+      "sign_ops_per_s_all_cores": 34296.666666666664,
+      "verify_ops_per_s_one_core": 14766.026877609404,
+      "parallel_workers": 1
+    },
+    {
+      "scheme": "ed25519",
+      "signature_bytes": 64,
+      "public_key_bytes": 32,
+      "keygen": {
+        "n": 200,
+        "median_us": 13.327,
+        "p95_us": 13.779,
+        "mean_us": 17.462329999999998
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 17.393,
+        "p95_us": 18.281,
+        "mean_us": 17.764503
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 39.265,
+        "p95_us": 52.166,
+        "mean_us": 40.3834015
+      },
+      "sign_ops_per_s_one_core": 56292.033613324274,
+      "sign_ops_per_s_all_cores": 55838.333333333336,
+      "verify_ops_per_s_one_core": 24762.649079969156,
+      "parallel_workers": 1
+    },
+    {
+      "scheme": "mldsa65-gopure",
+      "signature_bytes": 3309,
+      "public_key_bytes": 1952,
+      "keygen": {
+        "n": 200,
+        "median_us": 365.661,
+        "p95_us": 411.695,
+        "mean_us": 371.39968500000003
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 370.755,
+        "p95_us": 1349.655,
+        "mean_us": 498.504856
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 64.409,
+        "p95_us": 78.065,
+        "mean_us": 65.89939650000001
+      },
+      "sign_ops_per_s_one_core": 2005.9985132822858,
+      "sign_ops_per_s_all_cores": 1840.3333333333333,
+      "verify_ops_per_s_one_core": 15174.645795124996,
+      "parallel_workers": 1
+    },
+    {
+      "scheme": "mldsa65-gopure-uncached",
+      "signature_bytes": 3309,
+      "public_key_bytes": 1952,
+      "keygen": {
+        "n": 0,
+        "median_us": 0,
+        "p95_us": 0,
+        "mean_us": 0
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 498.6,
+        "p95_us": 1421.459,
+        "mean_us": 621.6719224999999
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 146.551,
+        "p95_us": 190.522,
+        "mean_us": 153.4998385
+      },
+      "sign_ops_per_s_one_core": 0,
+      "sign_ops_per_s_all_cores": 0,
+      "verify_ops_per_s_one_core": 0,
+      "parallel_workers": 1
+    }
+  ]
+}

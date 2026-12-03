@@ -1,0 +1,1 @@
+{"before": {"Tcp:RetransSegs": 140, "TcpExt:TCPTimeouts": 0, "TcpExt:TCPLossProbes": 173, "TcpExt:TCPDelivered": 2719864, "softnet_dropped": 0}, "after": {"Tcp:RetransSegs": 1906, "TcpExt:TCPTimeouts": 0, "TcpExt:TCPLossProbes": 2029, "TcpExt:TCPDelivered": 3348329, "softnet_dropped": 2626}}

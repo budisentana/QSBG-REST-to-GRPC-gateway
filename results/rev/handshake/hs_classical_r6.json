@@ -1,0 +1,21 @@
+{
+  "bytes_client_to_server": 795.9815,
+  "bytes_server_to_client": 864.012,
+  "client_cpu_us_per_handshake": 395,
+  "handshakes_per_s": 1551.7884817702322,
+  "kex": "classical",
+  "latency": {
+    "count": 2000,
+    "mean_us": 606.9746775,
+    "min_us": 446.338,
+    "p50_us": 566.3868090391074,
+    "p90_us": 733.6160911221422,
+    "p95_us": 786.5357461666064,
+    "p99_us": 959.7230835355356,
+    "p999_us": 1218.5936521609585,
+    "max_us": 1323.655
+  },
+  "n": 2000,
+  "rep": 6,
+  "server_cpu_us_per_handshake": 380
+}

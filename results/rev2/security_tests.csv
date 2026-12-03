@@ -1,0 +1,29 @@
+config,case,expected,observed,result
+C2,"Valid signed request",accepted,accepted,pass
+C2,"Body changed after signing",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Timestamp changed after signing",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Request ID changed after signing",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"One bit of the signature flipped",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Signature header missing",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Signed with another key",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Signed under the batch context string",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Exact replay of an accepted request",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Validly signed, timestamp 31 s old",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Validly signed, timestamp 31 s ahead",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C2,"Genuine request after a forged one with the same ID",accepted,accepted,pass
+C2,"1,000 forged requests do not grow the replay cache",accepted,accepted,pass
+C2,"Replay cache full (limit 3 in this test)",rejected (RESOURCE_EXHAUSTED),rejected (RESOURCE_EXHAUSTED),pass
+C3,"Batch of 8, signature carrier first",accepted,accepted,pass
+C3,"Signature carrier arrives 30 ms after the other 7",accepted,accepted,pass
+C3,"Signature carrier 150 ms late (limit 100 ms): the other 7",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Signature carrier 150 ms late (limit 100 ms): the carrier itself",accepted,accepted,pass
+C3,"Signature carrier lost: the other 7 rejected after the limit",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Batch member carrying a forged root signature",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Rest of that batch after the forged signature",accepted,accepted,pass
+C3,"Member body changed after batching",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Member with a wrong leaf index",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Exact replay of an accepted member",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Root signed with another key",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Root signed under the message context string",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Batch larger than the limit (4 in this test)",rejected (UNAUTHENTICATED),rejected (UNAUTHENTICATED),pass
+C3,"Batch-root cache full (limit 2 in this test)",rejected (RESOURCE_EXHAUSTED),rejected (RESOURCE_EXHAUSTED),pass

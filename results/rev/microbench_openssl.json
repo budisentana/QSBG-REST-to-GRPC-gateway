@@ -1,0 +1,73 @@
+{
+  "library": "OpenSSL 4.0.2 25 Aug 2026",
+  "msg_len": 200,
+  "call_overhead_us": 0.06,
+  "results": [
+    {
+      "scheme": "ecdsa-p256 (OpenSSL)",
+      "signature_bytes": 71,
+      "keygen": {
+        "n": 200,
+        "median_us": 11.122,
+        "p95_us": 12.787,
+        "mean_us": 16.385135000000002
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 20.66,
+        "p95_us": 25.554,
+        "mean_us": 21.369431
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 61.003,
+        "p95_us": 74.57,
+        "mean_us": 62.317847
+      }
+    },
+    {
+      "scheme": "ed25519 (OpenSSL)",
+      "signature_bytes": 64,
+      "keygen": {
+        "n": 200,
+        "median_us": 25.902,
+        "p95_us": 28.185,
+        "mean_us": 26.921455
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 26.727,
+        "p95_us": 29.159,
+        "mean_us": 27.299489
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 84.918,
+        "p95_us": 98.991,
+        "mean_us": 86.6845645
+      }
+    },
+    {
+      "scheme": "mldsa65 (OpenSSL)",
+      "signature_bytes": 3309,
+      "keygen": {
+        "n": 200,
+        "median_us": 144.178,
+        "p95_us": 160.285,
+        "mean_us": 147.729365
+      },
+      "sign": {
+        "n": 2000,
+        "median_us": 578.175,
+        "p95_us": 1887.532,
+        "mean_us": 736.0355065
+      },
+      "verify": {
+        "n": 2000,
+        "median_us": 134.44,
+        "p95_us": 150.379,
+        "mean_us": 136.94649950000002
+      }
+    }
+  ]
+}

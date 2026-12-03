@@ -1,0 +1,10 @@
+test,offered_rate,statistic,p
+p99 default vs nice,2000,,0.7
+p99 default vs nice,3000,,0.7
+p99 default vs nice,5000,,0.4
+spearman internal_new_connections ~ p99,all,0.7571063997665892,0.00027485572633781645
+spearman tcp_loss_probes ~ p99,all,0.4984520123839009,0.03525363586497097
+spearman tcp_retrans_segs ~ p99,all,0.4943240454076367,0.03704404980744616
+spearman backend_handler_max_ms ~ p99,all,0.6388028895768835,0.004322124802950012
+spearman loadgen_cpu_pct ~ p99,all,0.5046439628482973,0.032693733377739086
+spearman softnet_dropped ~ p99,all,0.19133076459217682,0.4469322923902478

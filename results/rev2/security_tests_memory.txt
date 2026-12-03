@@ -1,0 +1,2 @@
+replay_cache_bytes_per_entry|146
+lost carrier: rejected after 100ms
